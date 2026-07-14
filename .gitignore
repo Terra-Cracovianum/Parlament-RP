@@ -1,0 +1,26 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next
+/out
+next-env.d.ts
+
+# generated data (real data + photos are produced by `npm run sync` in CI)
+/public/photos
+/public/photos-mini
+/public/places
+/public/votings
+/public/legislation
+/data/places-cache
+/data/votings-cache
+/data/attendance.json
+/data/votings-diag.txt
+/data/legislation
+/data/legislation-cache
+/data/legislation-diag.txt
+
+# misc
+.DS_Store
+*.tsbuildinfo
+.env*.local
